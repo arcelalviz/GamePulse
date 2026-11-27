@@ -1,0 +1,22 @@
+* { box-sizing: border-box; }
+html, body { margin: 0; height: 100%; overflow: hidden; }
+body {
+    background: #141415;
+    color: #f0f0f1;
+    font: 12px/1.5 "Segoe UI", system-ui, sans-serif;
+    font-variant-numeric: tabular-nums;
+    user-select: none;
+    border: 1px solid #303034;
+    padding: 10px 14px;
+}
+header, footer { display: flex; align-items: center; justify-content: space-between; gap: 8px; }
+header strong { font-size: 13px; letter-spacing: -0.02em; }
+header span { color: #a3bb96; font-size: 11px; }
+main { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); margin: 7px 0 6px; }
+main div { display: flex; flex-direction: column; padding-left: 10px; border-left: 1px solid #303034; }
+main div:first-child { padding-left: 0; border: 0; }
+main span, footer { color: #96969f; font-size: 10px; }
+main strong { font-size: 22px; line-height: 1.2; font-weight: 500; white-space: nowrap; }
+main div:first-child strong { color: #a3bb96; }
+#target { overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+footer span:last-child { flex-shrink: 0; }

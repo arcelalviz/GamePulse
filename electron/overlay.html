@@ -1,0 +1,21 @@
+<!doctype html>
+<html lang="en">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1">
+        <meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self'; base-uri 'none'; object-src 'none'">
+        <link rel="stylesheet" href="overlay.css">
+        <title>GamePulse Overlay</title>
+    </head>
+    <body>
+        <header><strong>GamePulse</strong><span id="status">Connecting</span></header>
+        <main>
+            <div><span>FPS</span><strong id="fps">—</strong></div>
+            <div><span>CPU</span><strong id="cpu">—</strong></div>
+            <div><span>GPU</span><strong id="gpu">—</strong></div>
+            <div><span>RAM</span><strong id="ram">—</strong></div>
+        </main>
+        <footer><span id="target">System-wide</span><span>Ctrl + Shift + O</span></footer>
+        <script src="overlay.js"></script>
+    </body>
+</html>
